@@ -1,0 +1,120 @@
+@font-face {
+    font-family: 'Odin';
+    src: url('Odin-Font/Norse-Bold.woff2') format('woff2'),
+        url('Odin-Font/Norse-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('Odin-Font/Montserrat-Regular.woff2') format('woff2'),
+        url('Odin-Font/Montserrat-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.page{
+    display: flex; 
+}
+
+.hero-section{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    width:630px;
+    background-image:url(background\ image.jpg);
+    background-repeat:repeat;
+    background-size: contain;
+}
+#heading{
+    opacity: o.7;
+    margin-top: 27%;
+    font-family:"Odin", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 900;
+    font-size: 6rem;
+    height: 6rem;
+}
+
+.form-area{
+    padding-left: 20px;
+    font-family:"Montserrat" ,system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    width: 100%;
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 4px;
+}
+#signup{
+    padding-top:20px ;
+    padding-right: 150px;
+    font-family: inherit;
+    height: 40%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-items: center;
+    justify-content: center;
+}
+
+#signup div{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 50%;
+    height: 33%;
+}
+#signup input{
+    appearance: none;
+    border: none;
+    border-radius: 2px;
+    outline: 1.5px solid black;
+    width:80%;
+    height: 30%;
+    text-align: start;
+}
+
+button{
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 1rem ;
+    appearance: none;
+    outline: none;
+    border:none;
+    border-radius: 20px;
+    background-color: green;
+    height: 50px;
+    width: 150px;
+}
+
+p>a:hover{
+    opacity: 0.7;
+}
+input:hover, button:hover{
+    box-shadow: 1px 0px 10px black;
+    opacity: 0.7;
+}
+#signup input:focus{
+    border: 1px solid yellowgreen ;
+}
+#signup input:valid{
+    outline: 1px solid green;
+}
+#signup input:invalid{
+    outline: 1px solid red;
+}
+
+.paragraph{
+    width: 60ch;
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+    margin-bottom: 15px;
+}
